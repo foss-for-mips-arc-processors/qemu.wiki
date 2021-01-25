@@ -60,3 +60,16 @@ set qemuinstall        /PATH/TO/INSTALL/QEMU
 setenv       QEMU_HOME         $qemuinstall
 prepend-path PATH              $qemuinstall/bin
 ```
+
+**Note #1**: You could run into a subtle build issue with latest code-base (as of Jan 2021)
+```[1/49] Generating QAPI test (include) with a custom command
+[2/18] Generating qemu-version.h with a meson_exe.py custom command
+fatal: No names found, cannot describe anything.
+```
+This only happens if the src tree just has above referenced synopsys qemu code and is missing the upstream qemu repository reference.
+e.g. following works
+```git remote show
+gh         # git@github.com:foss-for-synopsys-dwc-arc-processors/qemu.git
+upstream   # https://gitlab.com/qemu-project/qemu.git
+```
+The reason being qemu build-system scripts/qemu-version.sh expects some git tag which don't exist in synopsys repo.
