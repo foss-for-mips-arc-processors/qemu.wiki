@@ -68,7 +68,8 @@ fatal: No names found, cannot describe anything.
 ```
 This only happens if the src tree just has above referenced synopsys qemu code and is missing the upstream qemu repository reference.
 e.g. following works
-```git remote show
+```
+git remote show
 gh         # git@github.com:foss-for-synopsys-dwc-arc-processors/qemu.git
 upstream   # https://gitlab.com/qemu-project/qemu.git
 ```
