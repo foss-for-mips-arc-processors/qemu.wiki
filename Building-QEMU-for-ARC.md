@@ -15,7 +15,6 @@ git clone --single-branch --branch REMOTE_BRANCH_NAME https://github.com/foss-fo
             --enable-debug                           \ # for developers
             --enable-debug-tcg                       \ # for developers
             --enable-trace-backends=simple           \ # for developers
-            --extra-cflags='-O0 -g3 -save-temps=obj' \ # for developers
             --disable-pie                              # needed for older GCCs (like CentOS 7)
 ```
 
