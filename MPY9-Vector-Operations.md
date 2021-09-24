@@ -4,7 +4,7 @@ Mnemonic  | OpB type | OpC type | Operation
 ----------|----------|----------|------------------
 vadd2h    |  int16_t |  int16_t | (a.h1, a.h0) = (b.h1, b.h0) + (c.h1, c.h0)
 vsub2h    |  int16_t |  int16_t | (a.h1, a.h0) = (b.h1, b.h0) - (c.h1, c.h0)
-dmpyh     |  int16_t |  int16_t | a = ACC = (b.h1 * c.h1) + (b.h0 + c.h0)
+dmpyh     |  int16_t |  int16_t | ACC = (b.h1 * c.h1) + (b.h0 + c.h0); a = ACC.w0
 dmpyhu    | uint16_t | uint16_t | a = ACC = (b.h1 * c.h1) + (b.h0 + c.h0)
 dmach     |  int16_t |  int16_t | a = ACC = ACC + (b.h1 * c.h1) + (b.h0 + c.h0)
 dmachu    | uint16_t | uint16_t | a = ACC = ACC + (unsigend) (b.h1 * c.h1) + (unsigned) (b.h0 + c.h0)
