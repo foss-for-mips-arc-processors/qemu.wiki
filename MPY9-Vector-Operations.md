@@ -48,8 +48,8 @@ Two 32bit element vector:
 ```
 Mnemonic  | OpB type | OpC type | Operation
 ----------|----------|----------|------------------
-vadd2     | int32_t |  int32_t | (A.w1, A.w0) = (B.w1, B.w0) + (C.w1, C.w0)
-vsub2     | int32_t |  int32_t | (A.w1, A.w0) = (B.w1, B.w0) - (C.w1, C.w0)
-vaddsub   | int32_t |  int32_t | (A.w1, A.w0) = (B.w1 + B.w0) (C.w1 - C.w0)
-vsubadd   | int32_t |  int32_t | (A.w1, A.w0) = (B.w1 - B.w0) (C.w1 + C.w0)
+vadd2     | int32_t  |  int32_t | (A.w1, A.w0) = (B.w1, B.w0) + (C.w1, C.w0)
+vsub2     | int32_t  |  int32_t | (A.w1, A.w0) = (B.w1, B.w0) - (C.w1, C.w0)
+vaddsub   | int32_t  |  int32_t | (A.w1, A.w0) = (B.w1 + B.w0),(C.w1 - C.w0)
+vsubadd   | int32_t  |  int32_t | (A.w1, A.w0) = (B.w1 - B.w0),(C.w1 + C.w0)
 ```
