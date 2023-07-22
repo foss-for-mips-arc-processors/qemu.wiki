@@ -51,4 +51,4 @@ TIMER_BUILD.T0 | Fully supported | `--global cpu.timer0=true/false`
 TIMER_BUILD.T1 | Fully supported | `--global cpu.timer1=true/false`
 TIMER_BUILD.RTC | Fully supported | `--global cpu.rtc-opt=true/false`
 TIMER_BUILD.P0 | Not supported | 
-TIMER_BUILD.P0 | Not supported | 
+TIMER_BUILD.P1 | Not supported | 
