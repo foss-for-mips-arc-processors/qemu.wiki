@@ -60,6 +60,7 @@ This means that instead of being limited to hardcoded machines and their specifi
 
 * Add information on how fdt devices are identified and generated
 * Add per device information as they are added
+* Multiple basic tutorials
 
 
 
