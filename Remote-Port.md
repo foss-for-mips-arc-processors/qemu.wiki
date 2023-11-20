@@ -27,7 +27,7 @@ As long as the simulations are coherent with what each provides, nothing on the 
 
 ### Status
 
-Branch `remote-port` currently supports memory based accesses (reads/writes for memory masters/slaves) into the SystemC simulation.
+Branch [remote_port](https://github.com/foss-for-synopsys-dwc-arc-processors/qemu/tree/remote_port) currently supports memory based accesses (reads/writes for memory masters/slaves) into the SystemC simulation.
 
 It can be used together with Xilinxs zynq_demo. In this demo, Reads/Writes made in QEMU to the 0x40000000 memory space are redirected to the [debugdev](https://github.com/Xilinx/systemctlm-cosim-demo/blob/master/debugdev.cc).
 
@@ -50,13 +50,13 @@ These changes are (besides the ones to include the devices):
 * softmmu/memory.c
 * softmmu/vl.c
 
-See more details in the [first commit](99b2ff50b900415056a57e2e23d00145905f6835) of the `remote-port` branch, which contains solely these adaptations.
+See more details in the [first commit](https://github.com/foss-for-synopsys-dwc-arc-processors/qemu/commit/99b2ff50b900415056a57e2e23d00145905f6835) of the `remote_port` branch, which contains solely these adaptations.
 
 They aren't very invasive, and a few seem to be 'temporary', but should still be taken into consideration.
 
 ### Generic devices
 
-The other interesting change is the addition of generic FDT devices. This is currently **not** present in the `remote-port` branch
+The other interesting change is the addition of generic FDT devices. This is currently **not** present in the `remote_port` branch
 
 This change enables QEMU to generate and configure devices dynamically by inspecting a device tree from a file provided via command-line argument
 
