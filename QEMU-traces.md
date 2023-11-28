@@ -43,6 +43,13 @@ qemu-system-arc --trace events=events.trc ... # your normal QEMU invocation
 <qemu_src>/scripts/simpletrace.py <qemu_src>/target/arc/trace-events trace-* # Override * with QEMU <pid>
 ```
 
+# GDBStub Alternative
+
+Since QEMU has a GDBStub, it is always possible to automate GDB to collect some information for us.
+
+An example of such automation is to only trace instructions running inside a function. Example script [here](https://github.com/foss-for-synopsys-dwc-arc-processors/qemu/files/13487264/label_trace.py.txt).
+
+
 ## References
 More info about traces in:
 - QEMU source dir docs/devel/tracing.txt;
