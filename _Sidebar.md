@@ -1,8 +1,7 @@
 # Using the port
 
 * [Building QEMU for ARC](Building-QEMU-for-ARC)
-* [Running baremetal applications](Running-baremetal-applications)
-* [Running Linux](Running-Linux)
+* [Running baremetal applications and Linux](Running-baremetal-applications-and-Linux)
 * [User mode emulation](User-mode-emulation)
 
 # QEMU port state
