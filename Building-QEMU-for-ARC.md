@@ -1,5 +1,3 @@
-# Building QEMU for ARC
-
 Build and install QEMU for system and user mode emulation:
 
 ```
